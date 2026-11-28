@@ -1,0 +1,20 @@
+# Python virtual environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node / Vite frontend dependencies and build artifacts
+frontend/node_modules/
+frontend/dist/
+
+# Generated encryption outputs and runtime session files
+outputs/
+backend/sessions/
+backend/metrics.json
+
+# Environment variables and OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db

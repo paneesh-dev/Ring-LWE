@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #f5f5f7;
+    color: #1d1d1f;
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Inter', system-ui, sans-serif;
+    overflow-x: hidden;
+    letter-spacing: -0.011em;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', system-ui, sans-serif;
+    letter-spacing: -0.028em;
+  }
+}
+
+.apple-surface {
+  background-color: #f5f5f7;
+}
+
+.apple-card {
+  background: #ffffff;
+  border-radius: 22px;
+  border: 1px solid rgba(0, 0, 0, 0.04);
+  box-shadow: 2px 4px 16px rgba(0, 0, 0, 0.045);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.apple-card-hover:hover {
+  transform: translateY(-4px) scale(1.008);
+  box-shadow: 0 18px 40px -12px rgba(0, 0, 0, 0.11);
+}
+
+.apple-dark-card {
+  background: linear-gradient(155deg, #161617 0%, #000000 100%);
+  color: #f5f5f7;
+  border-radius: 22px;
+  box-shadow: 0 14px 36px -10px rgba(0, 0, 0, 0.32);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.apple-dark-card:hover {
+  transform: translateY(-4px) scale(1.008);
+  box-shadow: 0 22px 46px -10px rgba(0, 0, 0, 0.45);
+}
+
+.apple-gradient-text {
+  background: linear-gradient(90deg, #0066cc 0%, #7c3aed 52%, #e11d48 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@keyframes shimmerFlow {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.shimmer-bar {
+  background: linear-gradient(90deg, #0071e3 0%, #6366f1 35%, #a855f7 65%, #0071e3 100%);
+  background-size: 200% 100%;
+  animation: shimmerFlow 2.6s linear infinite;
+}
+
+/* Hide scrollbars cleanly for Apple horizontal product shelf */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #f5f5f7;
+}
+::-webkit-scrollbar-thumb {
+  background: #d2d2d7;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #86868b;
+}
